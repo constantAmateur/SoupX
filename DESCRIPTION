@@ -8,12 +8,13 @@ Description: Quantify, profile and remove ambient mRNA contamination (the "soup"
 URL: https://github.com/constantAmateur/SoupX
 Suggests: knitr, rstan, DropletUtils, rmarkdown, formatR
 VignetteBuilder: knitr
-Imports: ggplot2, Matrix, methods, Seurat (>= 3.2.2)
+Imports: ggplot2, Matrix, methods, Rcpp, Seurat (>= 3.2.2)
+LinkingTo: Rcpp
 Depends: R (>= 3.5.0)
 LazyData: true
 LazyDataCompression: xz
 License: GPL-2
 Encoding: UTF-8
 RoxygenNote: 7.1.1
-NeedsCompilation: no
+NeedsCompilation: yes
 Packaged: 2018-06-20 10:26:40 UTC; ubuntu
